@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# From where? fromhere!
+# From where? fromhere! <img src="man/figures/logo.svg" align="right" height="139" alt="fromhere logo" />
 
 <!-- badges: start -->
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
