@@ -1,3 +1,7 @@
+# fromhere (development version)
+
+- The package lifecycle is now stable.
+
 # fromhere 0.1.0
 
 ## Initial Release
