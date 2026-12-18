@@ -1,14 +1,14 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/LICENSE-text.html</loc></url>
-<url><loc>/LICENSE.html</loc></url>
-<url><loc>/articles/index.html</loc></url>
-<url><loc>/articles/portable-paths.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/from_here.html</loc></url>
-<url><loc>/reference/fromhere-package.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/404.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/LICENSE-text.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/LICENSE.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/articles/index.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/articles/portable-paths.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/authors.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/index.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/news/index.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/reference/from_here.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/reference/fromhere-package.html</loc></url>
+<url><loc>https://pkg.mitchelloharawild.com/fromhere/reference/index.html</loc></url>
 </urlset>
 
