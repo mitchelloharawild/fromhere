@@ -1,0 +1,9 @@
+url: https://pkg.mitchelloharawild.com/fromhere/
+template:
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The fromhere hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
